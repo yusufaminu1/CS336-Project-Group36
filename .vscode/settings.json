@@ -1,0 +1,5 @@
+{
+    "java.release.version": "21",
+    "java.sourceCompatibility": "21",
+    "java.targetCompatibility": "21",
+}
